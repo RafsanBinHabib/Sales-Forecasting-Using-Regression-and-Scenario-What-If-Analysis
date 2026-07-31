@@ -1,0 +1,11 @@
+params,values
+Intercept,29.002837313999837
+C(Product_Category)[T.Fashion],0.19000894056892248
+C(Product_Category)[T.Home Decor],0.10174426390857239
+C(Product_Category)[T.Sports],0.10378568568863356
+C(Product_Category)[T.Toys],-0.110711473620138
+C(Customer_Segment)[T.Premium],1.2555132689721993
+C(Customer_Segment)[T.Regular],0.6175613860644191
+Price,0.00047563762345570807
+Discount,-0.016303370802800473
+Marketing_Spend,2.6481243485840522e-05
